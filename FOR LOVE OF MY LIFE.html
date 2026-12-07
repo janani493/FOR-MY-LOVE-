@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My karuvapaya❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, serif;
+            background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+            text-align: center;
+            color: #8b0035;
+            overflow-x: hidden;
+        }
+
+        .container {
+            margin: 100px auto;
+            padding: 35px;
+            width: 75%;
+            max-width: 450px;
+            background: rgba(255,255,255,0.75);
+            border-radius: 25px;
+            box-shadow: 0 0 25px #ff69b4;
+        }
+
+        h1 {
+            font-size: 35px;
+        }
+
+        p {
+            font-size: 19px;
+            line-height: 1.7;
+        }
+
+        button {
+            background: #ff4081;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 30px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d81b60;
+            transform: scale(1.08);
+        }
+
+        #surprise {
+            display: none;
+            margin-top: 25px;
+            font-size: 22px;
+            color: #d81b60;
+        }
+
+        .heart {
+            position: fixed;
+            bottom: -30px;
+            animation: float 6s linear infinite;
+            font-size: 25px;
+            pointer-events: none;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-110vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Hey, My karuvapaya ❤️</h1>
+
+    <p>
+        edo alagii payale luvvvv uhhhh deiiii.
+    </p>
+
+    <h2>♡ akii neethandei enaku elame ♡</h2>
+
+    <p>
+        MY EVERYTHING!! 💗
+    </p>
+
+    <button onclick="showLove()">
+        Click for a Surprise 💌
+    </button>
+
+    <div id="surprise">
+        HAPPY 500 DAYS TO US DA AKIII
+        <br><br>
+        Unaku ena naalum eponaalum na irupen di kunju ❤️
+        <br>
+        bonus point - I LUV UR SMILE!! 🌷
+    </div>
+</div>
+
+<script>
+    function showLove() {
+        document.getElementById("surprise").style.display = "block";
+    }
+
+    function createHeart() {
+        let heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration =
+            (3 + Math.random() * 4) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 7000);
+    }
+
+    setInterval(createHeart, 400);
+</script>
+
+</body>
+</html>
